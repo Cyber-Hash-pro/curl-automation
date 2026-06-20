@@ -1,0 +1,10 @@
+{
+  "name": "Backend",
+  "version": "1.0.0",
+  "main": "server.js",
+  "module": "commonjs",
+  "license": "MIT",
+  "dependencies": {
+    "express.js": "^1.0.0"
+  }
+}
