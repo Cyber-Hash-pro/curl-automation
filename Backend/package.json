@@ -1,10 +1,44 @@
 {
   "name": "Backend",
   "version": "1.0.0",
-  "main": "server.js",
-  "module": "commonjs",
+  "main": "server.ts",
+  "scripts": {
+    "dev": "tsx watch server.ts",
+    "start": "tsx server.ts",
+    "build": "tsc -p tsconfig.json"
+  },
   "license": "MIT",
   "dependencies": {
-    "express.js": "^1.0.0"
+    "@google/genai": "^2.9.0",
+    "@langchain/core": "^1.2.0",
+    "@langchain/google-genai": "^2.2.0",
+    "@langchain/langgraph": "^1.4.4",
+    "@langchain/openai": "^1.5.1",
+    "@openrouter/sdk": "^0.13.7",
+    "@pinecone-database/pinecone": "^8.0.0",
+    "axios": "^1.18.0",
+    "bcryptjs": "^3.0.3",
+    "cookie-parser": "^1.4.7",
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "express-rate-limit": "^8.5.2",
+    "express.js": "^1.0.0",
+    "imagekit": "^6.0.0",
+    "jsonwebtoken": "^9.0.3",
+    "mongoose": "^9.7.1",
+    "multer": "^2.2.0",
+    "socket.io": "^4.8.3"
+  },
+  "devDependencies": {
+    "@types/bcryptjs": "^2.4.6",
+    "@types/cookie-parser": "^1.4.8",
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.3",
+    "@types/jsonwebtoken": "^9.0.10",
+    "@types/multer": "^2.0.0",
+    "@types/node": "^26.0.0",
+    "tsx": "^4.20.4",
+    "typescript": "^5.8.3"
   }
 }
