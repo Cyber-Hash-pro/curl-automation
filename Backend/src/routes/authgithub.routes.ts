@@ -1,14 +1,16 @@
 
 import { Router } from 'express'
-import { Gethelo } from '../controllers/authgithub.controller'
+import {
+	Gethelo,
+	createAuthgithub,
+	handleGithubCallback,
+} from '../controllers/authgithub.controller'
 
 const router = Router()
 
-router.get('/', (req, res) => {
-	Gethelo(req, res)
-})
-
-router.get
+router.get('/', Gethelo)
+router.get('/github', createAuthgithub)
+router.get('/github/callback', handleGithubCallback)
 
 
 export default router

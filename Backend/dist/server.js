@@ -11,3 +11,4 @@ const httpserver = (0, http_1.createServer)(index_js_1.default);
 httpserver.listen(3000, () => {
     console.log('server run 3000');
 });
+// npx tsx cli/index.ts g module chat
